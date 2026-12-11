@@ -97,6 +97,10 @@
                     "type": "string",
                     "description": "If specified, the ruleset file will be used to alter severity of specific diagnostics."
                 },
+                "EnableExternalRulesets": {
+                    "type": "boolean",
+                    "description": "Allows URLs to be used for the project ruleset or included rulesets."
+                },
                 "Target": {
                     "type": "string",
                     "description": "Specify the compilation target.: internal, solution, extension",
